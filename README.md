@@ -124,10 +124,11 @@ http://127.0.0.1:5000
 Computer Engineering Student
 
 GitHub:-
-https://github.com/samir-phad
+https://github.com/adityachormale13-hue
+
 
 LinkedIn:-
-https://www.linkedin.com/in/samir-phad
+https://www.linkedin.com/in/aditya-chormale-4b8072344
 
 ---
 
